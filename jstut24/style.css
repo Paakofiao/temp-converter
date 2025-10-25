@@ -1,0 +1,36 @@
+body{
+    
+   background: hsla(0, 7%, 23%, 0.749);
+}
+
+
+form{
+    padding: 20px;
+    background-color: white;
+    margin-left: auto;
+    margin-right: auto;
+    width: 300px;
+    height: 300px;
+   border-radius: 6px;
+    text-align: center;
+    box-shadow: 5px 5px 15px #9d9999;
+}
+
+
+#textBox{
+    width: 50%;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+label{
+    font-size: large;
+    
+}
+
+button{
+    margin-top: 15px;
+    cursor: pointer;
+}
+
